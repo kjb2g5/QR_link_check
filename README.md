@@ -4,7 +4,7 @@
 
 ## 1. 먼저 실행하기 (Windows / VS Code)
 
-ZIP을 **압축 해제**한 다음, `main.py`가 있는 `qr_link_prototype` 폴더를 VS Code에서 엽니다. Python 3.11 또는 3.12 환경을 권장합니다.
+ZIP을 **압축 해제**한 다음, `main.py`가 있는 `QR_link_check` 폴더를 VS Code에서 엽니다. Python 3.11 또는 3.12 환경을 권장합니다.
 
 VS Code 터미널에서 아래 명령을 한 줄씩 실행하세요. 가상환경 활성화 없이 해당 Python을 직접 실행하므로 PowerShell 실행 정책 변경이 필요 없습니다.
 
