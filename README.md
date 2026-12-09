@@ -1,6 +1,6 @@
 # 누르기 전, 한 번 더! — QR LINK CHECK
 
-확정 계획의 **Tkinter + OpenCV + Google Safe Browsing API** 흐름을 구현한 학습용 프로토타입입니다. QR 이미지에서 주소를 추출하고, 사용자가 조회 버튼을 누르면 Google의 알려진 위협 정보와 대조합니다. 대상 URL에는 접속하지 않습니다.
+확정 계획의 **Tkinter + OpenCV + Google Safe Browsing API** 흐름을 구현한 학습용 프로그램입니다. QR 이미지에서 주소를 추출하고, 사용자가 조회 버튼을 누르면 Google의 알려진 위협 정보와 대조합니다. 대상 URL에는 접속하지 않습니다.
 
 ## 1. 먼저 실행하기 (Windows / VS Code)
 
